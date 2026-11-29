@@ -1,22 +1,46 @@
 import React from "react";
-import format from "date-fns/format";
 
+import {Shell, Tags, formatDate, wordStats} from "./components/shell";
+
+// Mirrors themes/rewired/layouts/page.html for pages in the "posts" section.
 export default class PostPreview extends React.Component {
   render() {
     const {entry, widgetFor, getAsset} = this.props;
-    const image = getAsset(entry.getIn(["data", "image"]));
+    const data = (key) => entry.getIn(["data", key]);
+    const image = data("image") && getAsset(data("image"));
+    const {words, minutes} = wordStats(data("body"));
 
-    return <div className="mw6 center ph3 pv4">
-      <h1 className="f2 lh-title b mb3">{ entry.getIn(["data", "title"])}</h1>
-      <div className="flex justify-between grey-3">
-        <p>{ format(entry.getIn(["data", "date"]), "iii, MMM d, yyyy") }</p>
-        <p>Read in x minutes</p>
-      </div>
-      <div className="cms mw6">
-        <p>{ entry.getIn(["data", "description"]) }</p>
-        { image && <img src={ image } alt={ entry.getIn(["data", "title"])} /> }
-        { widgetFor("body") }
-      </div>
-    </div>;
+    return <Shell>
+      <article className="page page--post">
+        <a className="page__back" href="#">← back to blog</a>
+
+        <header className="page__header">
+          <h1 className="page__title">{data("title")}</h1>
+
+          <div className="page__meta">
+            <time>{formatDate(data("date"))}</time>
+            <span aria-hidden="true">{"//"}</span>
+            <span>{words} words</span>
+            <span aria-hidden="true">{"//"}</span>
+            <span>{minutes} min</span>
+          </div>
+
+          {data("description") && <p className="page__description">{data("description")}</p>}
+        </header>
+
+        {image &&
+          <figure className="content-figure page__cover">
+            <img src={image.toString()} alt={data("title")} />
+          </figure>}
+
+        <div className="page__content">
+          {widgetFor("body")}
+        </div>
+
+        <footer className="page__footer">
+          <Tags tags={data("tags")} />
+        </footer>
+      </article>
+    </Shell>;
   }
 }

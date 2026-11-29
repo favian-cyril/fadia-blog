@@ -1,0 +1,36 @@
+title = "Brain Library"
+
+[params]
+images = ["img/og-image.jpg"]
+author = "Fadiyah Alaidrus"
+descriptionLines = ["A multimedia storyteller. Started a career in journalism and now experimenting with interactive media and videogames."]
+tagline = "I write my thoughts on videogames on the [blog](/posts/) and share my published works on \"projects\"."
+
+[params.footer]
+text = "made with ♥ and [Hugo](https://gohugo.io/) // theme [rewired](https://github.com/RigleGit/rewired)"
+prompt = "user@myblog:~$"
+
+[[params.social]]
+name = "Itch.io"
+url = "https://fadiaanaa.itch.io/"
+icon = "fa-brands fa-itch-io"
+
+[[params.social]]
+name = "Instagram"
+url = "https://www.instagram.com/fadiaanaa/"
+icon = "fa-brands fa-instagram"
+
+[[params.social]]
+name = "LinkedIn"
+url = "https://www.linkedin.com/in/fadiyah/"
+icon = "fa-brands fa-linkedin"
+
+[[params.social]]
+name = "Twitter"
+url = "https://twitter.com/fadiaanaa"
+icon = "fa-brands fa-twitter"
+
+[[params.social]]
+name = "Bluesky"
+url = "https://bsky.app/profile/fadiyah.bsky.social"
+icon = "fa-brands fa-bluesky"

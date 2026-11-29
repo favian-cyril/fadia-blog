@@ -1,13 +1,40 @@
 baseurl = "/"
-languageCode = "en-us"
-languageLang = "en"
-title = "My Blog"
+locale = "en-US"
 theme = "rewired"
 
-# RSS, categories and tags disabled for an easy start
-# See configuration options for more details: 
-# https://gohugo.io/getting-started/configuration/#toml-configuration
-disableKinds = ["RSS", "taxonomy", "taxonomyTerm"]
+# The site title and homepage settings (author, description, tagline,
+# social links, footer) live in config/_default/hugo.toml, which is
+# edited through the CMS under "Homepage". Hugo merges both files.
+
+[taxonomies]
+tag = "tags"
+category = "categories"
 
 [params]
-images = ["img/og-image.jpg"]
+blogPageSize = 5
+
+[params.toc]
+enabled = true
+ordered = true
+startLevel = 1
+endLevel = 3
+
+[[menus.main]]
+name = "home"
+pageRef = "/"
+weight = 10
+
+[[menus.main]]
+name = "blog"
+pageRef = "/posts"
+weight = 20
+
+[[menus.main]]
+name = "projects"
+pageRef = "/projects"
+weight = 30
+
+[[menus.main]]
+name = "contact"
+pageRef = "/contact"
+weight = 40

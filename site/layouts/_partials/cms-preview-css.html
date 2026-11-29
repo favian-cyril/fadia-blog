@@ -1,0 +1,20 @@
+{{- /*
+Publishes the theme's stylesheet at a fixed, unfingerprinted URL
+(/admin/preview.css) so the Decap CMS preview pane can load it.
+Mirrors the bundling order in themes/rewired/layouts/_partials/head/css.html.
+*/ -}}
+{{- $styles := slice -}}
+{{- range resources.Match "css/[0-9][0-9]-*.css" -}}
+	{{- $styles = $styles | append . -}}
+{{- end -}}
+{{- range resources.Match "css/components/*.css" -}}
+	{{- $styles = $styles | append . -}}
+{{- end -}}
+{{- range resources.Match "css/pages/*.css" -}}
+	{{- $styles = $styles | append . -}}
+{{- end -}}
+{{- with resources.Get "css/99-responsive.css" -}}
+	{{- $styles = $styles | append . -}}
+{{- end -}}
+{{- $css := $styles | resources.Concat "admin/preview.src.css" | css.Build (dict "minify" true "sourceMap" "none") -}}
+{{- ($css | resources.Copy "admin/preview.css").Publish -}}

@@ -1,7 +1,8 @@
 baseurl = "/"
 languageCode = "en-us"
 languageLang = "en"
-title = "Kaldi"
+title = "My Blog"
+theme = "rewired"
 
 # RSS, categories and tags disabled for an easy start
 # See configuration options for more details: 

@@ -1,6 +1,6 @@
 ---
 title: Floods Inundate Jakarta After Cuts to Disaster Relief
-date: 2026-11-30T15:56:26.236Z
+date: 2025-07-06T14:56:26.236Z
 description: A long-form feature on Indonesia's budget cut impact on flood
   problem, published on Global Press Journal.
 projectUrl: https://globalpressjournal.com/asia/indonesia/floods-inundate-jakarta-cuts-disaster-relief/

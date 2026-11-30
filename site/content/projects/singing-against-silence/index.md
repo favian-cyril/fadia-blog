@@ -5,7 +5,7 @@ description: "Photo Story for the Global Press Journal: Women who lived through
   Indonesia’s anti-communist terror blend art and protest to block government
   plans that would honor their jailer as a hero."
 projectUrl: https://globalpressjournal.com/asia/indonesia/singing-against-silence/
-status: completed
+status: active
 accent: purple
 tags:
   - PhotoStory

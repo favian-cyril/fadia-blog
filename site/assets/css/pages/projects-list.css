@@ -1,0 +1,62 @@
+/* Project additions for site/layouts/projects/section.html.
+   Picked up automatically by the theme's CSS bundle (css/pages/*.css). */
+
+/* The theme's project cards sit next to the blog sidebar here, so keep
+   the page at full width. */
+.blog-page.projects-page {
+  max-width: none;
+}
+
+/* No separate meta column: the date and category sit under the
+   description, so the description gets the full width.
+   Desktop only: below 821px the theme's mobile card layout takes over. */
+@media (min-width: 821px) {
+  .blog-page .projects-card__link {
+    grid-template-columns: 4.8rem 1fr auto;
+  }
+}
+
+/* Projects without an icon: just text and arrow, at every screen width.
+   (Two-class selectors so they win over the theme's mobile rules.) */
+.projects-card--no-icon .projects-card__link {
+  grid-template-columns: 1fr auto;
+}
+
+.projects-card--no-icon .projects-card__arrow {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+/* Date · category row under the description. */
+.project-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  color: var(--muted-soft);
+  font-size: 0.85rem;
+}
+
+.project-card__separator {
+  color: var(--muted);
+}
+
+/* Sidebar tags are filter buttons here (links on the blog). */
+.projects-page button.blog-tag-cloud__tag {
+  font: inherit;
+  font-size: 0.8rem;
+  line-height: inherit;
+  cursor: pointer;
+}
+
+.projects-page .blog-tag-cloud__tag.is-active {
+  color: var(--pink);
+  border-color: rgba(255, 121, 198, 0.85);
+  background: rgba(255, 121, 198, 0.1);
+  text-shadow: 0 0 12px rgba(255, 121, 198, 0.3);
+}
+
+/* Categories replace the theme's status, in the project's accent colour. */
+.project-card__category {
+  color: var(--project-accent);
+}

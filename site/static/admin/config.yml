@@ -22,6 +22,8 @@ collections: # A list of collections the CMS should be able to edit
       - {label: "Publish Date", name: "date", widget: "datetime"}
       - {label: "Intro Blurb", name: "description", widget: "text"}
       - {label: "Image", name: "image", widget: "image", required: false}
+      - {label: "Categories", name: "categories", widget: "relation", collection: "pages", file: "blog", search_fields: ["categoryList.*.name"], value_field: "categoryList.*.name", display_fields: ["categoryList.*.name"], multiple: true, required: false, hint: "Manage the list under Pages → Blog Page"}
+      - {label: "Tags", name: "tags", widget: "list", required: false}
       - {label: "Body", name: "body", widget: "markdown"}
   - name: "projects"
     label: "Projects"
@@ -36,7 +38,7 @@ collections: # A list of collections the CMS should be able to edit
       - {label: "Date", name: "date", widget: "datetime"}
       - {label: "Short Description", name: "description", widget: "text", hint: "Shown on the project card"}
       - {label: "Project Link", name: "projectUrl", widget: "string", required: false, hint: "External link (e.g. itch.io page or published article). Leave empty to link to this project's own page."}
-      - {label: "Status", name: "status", widget: "select", default: "completed", options: ["active", "paused", "completed"]}
+      - {label: "Categories", name: "categories", widget: "relation", collection: "pages", file: "projects", search_fields: ["categoryList.*.name"], value_field: "categoryList.*.name", display_fields: ["categoryList.*.name"], multiple: true, required: false, hint: "Manage the list under Pages → Projects Page"}
       - {label: "Accent Colour", name: "accent", widget: "select", default: "purple", options: ["purple", "pink", "cyan", "green", "orange", "yellow", "red"]}
       - {label: "Icon", name: "icon", widget: "string", required: false, hint: "Font Awesome class, e.g. fa-solid fa-gamepad or fa-regular fa-newspaper"}
       - {label: "Tags", name: "tags", widget: "list", required: false}
@@ -45,6 +47,38 @@ collections: # A list of collections the CMS should be able to edit
   - name: "pages"
     label: "Pages"
     files:
+      # Section settings use _index.markdown (not .md) so they don't show up as
+      # entries in the Post/Projects collections, which only list .md files.
+      - file: "site/content/posts/_index.markdown"
+        label: "Blog Page"
+        name: "blog"
+        format: "yaml-frontmatter"
+        editor: {preview: false}
+        fields:
+          - {label: "Title", name: "title", widget: "string", hint: "Shown as /title at the top of the blog page"}
+          - {label: "Description", name: "description", widget: "text", required: false}
+          - label: "Categories"
+            name: "categoryList"
+            widget: "list"
+            summary: "{{fields.name}}"
+            hint: "Categories you can choose from when editing a post"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+      - file: "site/content/projects/_index.markdown"
+        label: "Projects Page"
+        name: "projects"
+        format: "yaml-frontmatter"
+        editor: {preview: false}
+        fields:
+          - {label: "Title", name: "title", widget: "string", hint: "Shown as /title at the top of the projects page"}
+          - {label: "Description", name: "description", widget: "text", required: false}
+          - label: "Categories"
+            name: "categoryList"
+            widget: "list"
+            summary: "{{fields.name}}"
+            hint: "Categories you can choose from when editing a project"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
       - file: "site/content/contact/_index.md"
         label: "Contact Page"
         name: "contact"

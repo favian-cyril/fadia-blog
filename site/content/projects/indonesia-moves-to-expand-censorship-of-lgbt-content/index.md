@@ -4,11 +4,11 @@ date: 2025-05-18T14:41:29.538Z
 description: A feature about Indonesia's censorship of LGBT content published on
   Global Press Journal.
 projectUrl: https://globalpressjournal.com/asia/indonesia/indonesia-moves-to-expand-censorship-of-lgbt-content/
-status: active
+status: completed
 accent: purple
 icon: fa-newspaper
 tags:
-  - Journalism
+  - Journalistic
   - GlobalPressJournal
   - Technology
   - Politics

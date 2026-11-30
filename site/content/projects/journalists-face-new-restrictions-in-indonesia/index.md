@@ -10,5 +10,6 @@ tags:
   - Journalistic
   - Politics
   - MediaFreedom
+  - GlobalPressJournal
 draft: false
 ---

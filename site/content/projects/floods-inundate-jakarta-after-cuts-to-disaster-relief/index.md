@@ -10,6 +10,7 @@ tags:
   - Journalistic
   - Politics
   - Environmental
+  - GlobalPressJournal
 draft: false
 ---
 EAST JAKARTA, INDONESIA — Wiyanti was crushed by exhaustion after spending noon until midnight trying to purge water and mud from her family’s home. It still wasn’t completely clean.

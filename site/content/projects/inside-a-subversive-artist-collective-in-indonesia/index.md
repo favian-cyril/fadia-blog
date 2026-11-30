@@ -10,6 +10,7 @@ accent: purple
 tags:
   - Journalistic
   - PhotoStory
+  - Photo Journalism
   - GlobalPressJournal
 draft: false
 ---

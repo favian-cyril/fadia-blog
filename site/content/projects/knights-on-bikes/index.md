@@ -8,5 +8,6 @@ categories:
   - Interactive Media
   - Fiction
 accent: purple
+icon: fa-solid fa-gamepad
 draft: false
 ---

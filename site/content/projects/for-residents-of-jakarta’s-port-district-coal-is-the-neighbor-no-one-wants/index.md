@@ -9,7 +9,6 @@ projectUrl: https://news.mongabay.com/2022/07/for-residents-of-jakartas-port-dis
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Environmental
   - Mongabay
 ---

@@ -10,7 +10,6 @@ projectUrl: https://www.wsj.com/articles/earthquake-in-indonesia-kills-at-least-
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Environmental
   - WSJ
 ---

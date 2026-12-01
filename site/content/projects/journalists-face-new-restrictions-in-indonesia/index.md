@@ -9,6 +9,7 @@ title: Journalists Face New Restrictions in Indonesia
 projectUrl: https://globalpressjournal.com/asia/indonesia/journalists-face-new-restrictions-indonesia/
 categories:
   - Journalism
+  - Photojournalism
 tags:
   - Journalistic
   - Politics

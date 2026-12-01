@@ -5,5 +5,6 @@ categoryList:
   - name: Interactive Media
   - name: Journalism
   - name: Photojournalism
+  - name: Editorial
   - name: Books
 ---

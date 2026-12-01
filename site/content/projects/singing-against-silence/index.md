@@ -13,5 +13,6 @@ categories:
   - Photojournalism
 tags:
   - Authoritarian
+  - Genocide
   - GlobalPressJournal
 ---

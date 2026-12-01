@@ -12,7 +12,6 @@ title: Indonesia Moves to Expand Censorship of LGBT Content
 projectUrl: https://globalpressjournal.com/asia/indonesia/indonesia-moves-to-expand-censorship-of-lgbt-content/
 icon: fa-newspaper
 tags:
-  - Journalistic
   - GlobalPressJournal
   - Technology
   - Politics

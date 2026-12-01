@@ -15,7 +15,7 @@ tags:
   - Politics
   - Technology
   - Censorship
-  - GlobalPressPress
+  - GlobalPressJournal
 ---
 JAKARTA, INDONESIA — One evening in mid-June, Imam Safingi received an email from the social media platform X, informing him that Indonesia’s Ministry of Communication and Digital Affairs demanded that his data visualization company, Perupadata, take down a post. The post, the ministry alleged, violated Indonesian law.
 

@@ -14,5 +14,6 @@ categories:
 tags:
   - Authoritarian
   - Genocide
+  - EnforcedDisappearance
   - GlobalPressJournal
 ---

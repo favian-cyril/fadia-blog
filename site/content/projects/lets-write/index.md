@@ -6,6 +6,6 @@ projectUrl: https://fadiaanaa.itch.io/lets-write
 categories:
   - Interactive Media
 accent: purple
-icon: ""
+icon: fa-solid fa-gamepad
 draft: false
 ---

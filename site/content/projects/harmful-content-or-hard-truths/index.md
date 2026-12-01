@@ -1,18 +1,21 @@
 ---
-title: Harmful Content or Hard Truths?
 date: 2025-09-29T15:06:33.501Z
 description: A long-form report on Indonesia's government-issued social media
   takedown requests that increasingly target posts deemed politically offensive,
   published on Global Press Journal.
-projectUrl: https://globalpressjournal.com/asia/indonesia/harmful-content-hard-truths/
-status: completed
 accent: purple
+draft: false
+status: completed
+title: Harmful Content or Hard Truths?
+projectUrl: https://globalpressjournal.com/asia/indonesia/harmful-content-hard-truths/
+categories:
+  - Journalism
+  - Photojournalism
 tags:
-  - Journalistic
   - Politics
   - Technology
-  - GlobalPressJournal
-draft: false
+  - Censorship
+  - GlobalPressPress
 ---
 JAKARTA, INDONESIA — One evening in mid-June, Imam Safingi received an email from the social media platform X, informing him that Indonesia’s Ministry of Communication and Digital Affairs demanded that his data visualization company, Perupadata, take down a post. The post, the ministry alleged, violated Indonesian law.
 

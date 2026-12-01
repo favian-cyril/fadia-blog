@@ -6,6 +6,7 @@ description: A 3D game about knights on bikes for the Fem Devs Game Jam 2026. I
 projectUrl: https://backtozin.itch.io/knights-on-bikes
 categories:
   - Interactive Media
+  - Fiction
 accent: purple
 draft: false
 ---

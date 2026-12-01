@@ -10,7 +10,6 @@ projectUrl: https://newnaratif.com/beyond-the-news-on-lgbtqia/
 categories:
   - Editorial
 tags:
-  - Editing
   - MediaFreedom
   - LGBTQIA+
   - NewNaratif

@@ -7,5 +7,6 @@ projectUrl: https://downpour.games/~favianca/d20-with-astarion-revolving-hearts
 categories:
   - Interactive Media
 accent: purple
+icon: fa-solid fa-gamepad
 draft: false
 ---

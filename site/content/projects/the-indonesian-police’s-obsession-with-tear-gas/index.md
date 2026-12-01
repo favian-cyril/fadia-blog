@@ -9,7 +9,6 @@ projectUrl: https://newnaratif.com/the-indonesian-polices-obsession-with-tear-ga
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Police
   - Politics
   - NewNaratif

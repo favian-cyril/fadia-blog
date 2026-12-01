@@ -9,7 +9,6 @@ projectUrl: https://www.wsj.com/lifestyle/fish-milk-indonesia-protein-drink-c99c
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Politics
   - WSJ
 ---

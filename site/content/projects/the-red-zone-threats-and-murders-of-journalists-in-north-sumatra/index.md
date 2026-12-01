@@ -10,7 +10,6 @@ projectUrl: https://newnaratif.com/the-red-zone-threats-and-murders-of-journalis
 categories:
   - Editorial
 tags:
-  - Editing
   - MediaFreedom
   - NewNaratif
 ---

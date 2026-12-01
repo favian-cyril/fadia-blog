@@ -10,7 +10,6 @@ projectUrl: https://www.wsj.com/articles/how-police-tactics-at-indonesia-soccer-
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Police
   - WSJ
 ---

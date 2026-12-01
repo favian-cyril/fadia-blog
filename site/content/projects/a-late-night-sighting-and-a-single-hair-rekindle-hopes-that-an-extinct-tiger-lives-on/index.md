@@ -10,6 +10,5 @@ projectUrl: https://www.wsj.com/science/javan-tiger-extinct-dna-2cf84d7d
 categories:
   - Journalism
 tags:
-  - Journalistic
   - WSJ
 ---

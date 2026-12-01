@@ -7,6 +7,8 @@ projectUrl: https://fadiaanaa.itch.io/almost-home
 categories:
   - Interactive Media
 accent: purple
-tags: []
+tags:
+  - Sexual Violence
+  - Labour
 draft: false
 ---

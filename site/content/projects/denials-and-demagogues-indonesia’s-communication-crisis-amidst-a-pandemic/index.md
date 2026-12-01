@@ -10,7 +10,6 @@ projectUrl: https://newnaratif.com/denials-and-demagogues-indonesias-communicati
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Politics
   - NewNaratif
 ---

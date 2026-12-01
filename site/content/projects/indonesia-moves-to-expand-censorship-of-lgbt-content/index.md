@@ -4,6 +4,7 @@ description: A feature about Indonesia's censorship of LGBT content published on
   Global Press Journal.
 categories:
   - Journalism
+  - Photojournalism
 accent: purple
 draft: false
 status: completed

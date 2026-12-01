@@ -9,7 +9,6 @@ projectUrl: https://newnaratif.com/while-the-resistance-self-quarantines/
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Environmental
   - Politics
   - NewNaratif

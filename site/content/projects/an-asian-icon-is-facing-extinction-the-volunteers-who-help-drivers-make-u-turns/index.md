@@ -10,6 +10,5 @@ projectUrl: https://www.wsj.com/lifestyle/traffic-controllers-drivers-indonesia-
 categories:
   - Journalism
 tags:
-  - Journalistic
   - WSJ
 ---

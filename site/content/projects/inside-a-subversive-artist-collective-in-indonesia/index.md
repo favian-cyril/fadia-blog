@@ -10,6 +10,7 @@ title: Inside a Subversive Artist Collective in Indonesia
 projectUrl: https://globalpressjournal.com/asia/indonesia/inside-subversive-artist-collective-indonesia/
 categories:
   - Journalism
+  - Photojournalism
 tags:
   - Journalistic
   - PhotoStory

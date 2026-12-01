@@ -7,4 +7,5 @@ categoryList:
   - name: Photojournalism
   - name: Editorial
   - name: Books
+  - name: Fiction
 ---

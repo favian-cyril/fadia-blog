@@ -9,7 +9,6 @@ projectUrl: https://newint.org/hyprocisy-play-indonesia-election
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Politics
   - Refugee
   - Genocide

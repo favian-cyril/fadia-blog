@@ -12,9 +12,6 @@ categories:
   - Journalism
   - Photojournalism
 tags:
-  - PhotoStory
-  - Journalistic
-  - Genocide
-  - "1965"
+  - Authoritarian
   - GlobalPressJournal
 ---

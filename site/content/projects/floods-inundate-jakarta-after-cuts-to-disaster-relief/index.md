@@ -9,6 +9,7 @@ title: Floods Inundate Jakarta After Cuts to Disaster Relief
 projectUrl: https://globalpressjournal.com/asia/indonesia/floods-inundate-jakarta-cuts-disaster-relief/
 categories:
   - Journalism
+  - Photojournalism
 tags:
   - Journalistic
   - Politics

@@ -10,7 +10,6 @@ projectUrl: https://www.wsj.com/articles/former-indonesian-police-officer-convic
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Police
   - WSJ
 ---

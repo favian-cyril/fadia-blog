@@ -10,7 +10,6 @@ projectUrl: https://www.wsj.com/world/asia/chinese-and-local-workers-clash-at-in
 categories:
   - Journalism
 tags:
-  - Journalistic
   - Labour
   - WSJ
 ---

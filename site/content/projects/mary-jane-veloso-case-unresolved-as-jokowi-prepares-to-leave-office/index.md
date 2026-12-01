@@ -10,7 +10,6 @@ projectUrl: https://www.aljazeera.com/news/2023/12/27/mary-jane-veloso-case-unre
 categories:
   - Journalism
 tags:
-  - Journalistic
   - DeathPenalty
   - HumanTrafficking
   - AlJazeera

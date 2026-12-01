@@ -1,18 +1,20 @@
 ---
-title: Indonesia Moves to Expand Censorship of LGBT Content
 date: 2025-05-18T14:41:29.538Z
 description: A feature about Indonesia's censorship of LGBT content published on
   Global Press Journal.
-projectUrl: https://globalpressjournal.com/asia/indonesia/indonesia-moves-to-expand-censorship-of-lgbt-content/
-status: completed
+categories:
+  - Journalism
 accent: purple
+draft: false
+status: completed
+title: Indonesia Moves to Expand Censorship of LGBT Content
+projectUrl: https://globalpressjournal.com/asia/indonesia/indonesia-moves-to-expand-censorship-of-lgbt-content/
 icon: fa-newspaper
 tags:
   - Journalistic
   - GlobalPressJournal
   - Technology
   - Politics
-draft: false
 ---
 JAKARTA, INDONESIA — A new bill in Parliament would widen the authority of the Indonesian Broadcasting Commission and increase its ability to censor content on digital platforms, including social media. The bill, which was leaked in March 2024 and put back on lawmakers’ priority list in November, explicitly prohibits content presenting lesbian, gay, bisexual and transgender “behavior” from being published online.
 

@@ -13,6 +13,7 @@ projectUrl: https://globalpressjournal.com/asia/indonesia/indonesia-moves-to-exp
 icon: fa-newspaper
 tags:
   - GlobalPressJournal
+  - Censorship
   - Technology
   - Politics
 ---

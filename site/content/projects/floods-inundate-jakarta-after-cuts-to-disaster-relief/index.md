@@ -11,7 +11,6 @@ categories:
   - Journalism
   - Photojournalism
 tags:
-  - Journalistic
   - Politics
   - Environmental
   - GlobalPressJournal

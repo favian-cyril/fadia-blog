@@ -9,7 +9,6 @@ projectUrl: https://newnaratif.com/dont-let-them-kill-my-mother-wishes/
 categories:
   - Journalism
 tags:
-  - Journalistic
   - DeathPenalty
   - Politics
   - HumanTrafficking

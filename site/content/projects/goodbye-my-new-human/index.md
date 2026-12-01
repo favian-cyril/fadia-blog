@@ -6,5 +6,6 @@ projectUrl: https://fadiaanaa.itch.io/goodbye-my-new-human
 categories:
   - Interactive Media
 accent: purple
+icon: fa-solid fa-gamepad
 draft: false
 ---

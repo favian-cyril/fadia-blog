@@ -7,7 +7,7 @@ projectUrl: https://fadiaanaa.itch.io/what-they-said
 categories:
   - Interactive Media
 accent: purple
-icon: fa-gamepad
+icon: fa-solid fa-gamepad
 tags:
   - Sexual Violence
 draft: false

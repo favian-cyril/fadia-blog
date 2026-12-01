@@ -16,14 +16,19 @@ url = "https://fadiaanaa.itch.io/"
 icon = "fa-brands fa-itch-io"
 
 [[params.social]]
-name = "Instagram"
-url = "https://www.instagram.com/fadiaanaa/"
-icon = "fa-brands fa-instagram"
-
-[[params.social]]
 name = "LinkedIn"
 url = "https://www.linkedin.com/in/fadiyah/"
 icon = "fa-brands fa-linkedin"
+
+[[params.social]]
+name = "Bluesky"
+url = "https://bsky.app/profile/fadiyah.bsky.social"
+icon = "fa-brands fa-bluesky"
+
+[[params.social]]
+name = "Instagram"
+url = "https://www.instagram.com/fadiaanaa/"
+icon = "fa-brands fa-instagram"
 
 [[params.social]]
 name = "Twitter"
@@ -31,6 +36,6 @@ url = "https://twitter.com/fadiaanaa"
 icon = "fa-brands fa-twitter"
 
 [[params.social]]
-name = "Bluesky"
-url = "https://bsky.app/profile/fadiyah.bsky.social"
-icon = "fa-brands fa-bluesky"
+icon = "fa-brands fa-mastodon"
+name = "Mastodon"
+url = "https://mastodon.social/@fadiyah"

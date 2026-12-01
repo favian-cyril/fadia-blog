@@ -12,8 +12,6 @@ categories:
   - Journalism
   - Photojournalism
 tags:
-  - Journalistic
-  - PhotoStory
-  - Photo Journalism
+  - Art
   - GlobalPressJournal
 ---

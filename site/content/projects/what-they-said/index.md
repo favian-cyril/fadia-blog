@@ -8,5 +8,7 @@ categories:
   - Interactive Media
 accent: purple
 icon: fa-gamepad
+tags:
+  - Sexual Violence
 draft: false
 ---

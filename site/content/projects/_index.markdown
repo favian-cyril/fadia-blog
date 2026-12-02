@@ -8,4 +8,5 @@ categoryList:
   - name: Editorial
   - name: Books
   - name: Fiction
+  - name: Podcast
 ---

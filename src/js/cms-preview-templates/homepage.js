@@ -7,8 +7,8 @@ const inlineMarkdown = (text) => ({
   __html: escape(text || "").replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "<a href=\"$2\">$1</a>")
 });
 
-// Mirrors the hero, social links and footer from themes/rewired/layouts/home.html
-// and _partials/footer.html. Latest posts/projects are filled in by Hugo, so they
+// Mirrors the hero, social links, newsletter and footer from site/layouts/home.html,
+// _partials/newsletter.html and the theme's _partials/footer.html. Latest posts/projects are filled in by Hugo, so they
 // aren't shown here.
 export default class HomepagePreview extends React.Component {
   render() {
@@ -17,6 +17,7 @@ export default class HomepagePreview extends React.Component {
     const lines = params("descriptionLines");
     const social = params("social");
     const footer = params("footer");
+    const newsletter = params("newsletter");
 
     return <Shell>
       <section className="home-hero">
@@ -43,6 +44,25 @@ export default class HomepagePreview extends React.Component {
               <span>{link.get("name")}</span>
             </a>
           )}
+        </section>}
+
+      {newsletter && newsletter.get("enabled") &&
+        <section className="home-section home-newsletter">
+          <h2 className="section-title">{newsletter.get("title") || "newsletter"}</h2>
+          {newsletter.get("description") &&
+            <p
+              className="home-newsletter__description"
+              dangerouslySetInnerHTML={inlineMarkdown(newsletter.get("description"))}
+            />}
+          {/* Not a real form, so nobody gets subscribed from the preview. */}
+          <div className="home-newsletter__form">
+            <span className="home-newsletter__label">{newsletter.get("label") || "Enter your email"}</span>
+            <div className="home-newsletter__row">
+              <input className="home-newsletter__input" type="email" readOnly />
+              <button className="home-newsletter__button" type="button">{newsletter.get("button") || "Subscribe"}</button>
+            </div>
+          </div>
+          <p className="home-newsletter__credit"><a href="#newsletter">Powered by Buttondown.</a></p>
         </section>}
 
       {footer &&

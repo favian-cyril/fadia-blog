@@ -1,0 +1,67 @@
+/* Homepage newsletter form (site/layouts/_partials/newsletter.html). */
+
+.home-newsletter__description {
+  max-width: 62ch;
+  margin: 0 0 0.8rem;
+  color: var(--text);
+}
+
+.home-newsletter__label {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--muted-soft);
+  font-size: 0.95rem;
+}
+
+.home-newsletter__row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  max-width: 32rem;
+}
+
+.home-newsletter__input {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.55rem 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: rgba(17, 18, 26, 0.5);
+  color: var(--text);
+  font: inherit;
+}
+
+.home-newsletter__input:focus {
+  outline: none;
+  border-color: var(--cyan);
+  box-shadow: 0 0 0 2px rgba(139, 233, 253, 0.1);
+}
+
+.home-newsletter__button {
+  padding: 0.55rem 1.1rem;
+  border: 1px solid var(--pink);
+  border-radius: 0;
+  background: rgba(255, 121, 198, 0.1);
+  color: var(--pink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.home-newsletter__button:hover {
+  background: rgba(255, 121, 198, 0.2);
+  text-shadow: 0 0 12px rgba(255, 121, 198, 0.32);
+}
+
+.home-newsletter__credit {
+  margin: 0.6rem 0 0;
+  font-size: 0.8rem;
+}
+
+.home-newsletter__credit a {
+  color: var(--muted-soft);
+}
+
+.home-newsletter__credit a:hover {
+  color: var(--pink);
+}

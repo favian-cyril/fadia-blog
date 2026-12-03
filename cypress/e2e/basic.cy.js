@@ -33,6 +33,18 @@ describe("homepage", () => {
     cy.get(".home-projects").should("exist");
   });
 
+  it("shows the newsletter form above the posts, unless it is turned off", () => {
+    cy.get("body").then(($body) => {
+      if ($body.find(".home-newsletter").length === 0) return;
+      cy.get(".home-newsletter ~ .home-posts").should("exist");
+      cy.get(".home-newsletter__form")
+        .should("have.attr", "method", "post")
+        .and("have.attr", "action")
+        .and("match", /^https:\/\/buttondown\.com\/api\/emails\/embed-subscribe\/.+/);
+      cy.get('.home-newsletter__form input[type="email"]').should("have.attr", "name", "email");
+    });
+  });
+
   it("shows working social links", () => {
     cy.get(".home-social__link").each(($a) => {
       expect($a.attr("href")).to.match(/^(https?:|mailto:)/);

@@ -6,6 +6,13 @@ author = "Fadiyah Alaidrus"
 descriptionLines = ["A multimedia storyteller. Started a career in journalism and now experimenting with interactive media and videogames."]
 tagline = "I write my thoughts on videogames on the [blog](/posts/) and share my published works on [projects](/projects/)."
 
+[params.newsletter]
+enabled = true
+title = "newsletter"
+description = ""
+label = "Enter your email"
+button = "Subscribe"
+
 [params.footer]
 text = "made with ♥ and [Hugo](https://gohugo.io/) // theme [rewired](https://github.com/RigleGit/rewired)"
 prompt = "user@myblog:~$"

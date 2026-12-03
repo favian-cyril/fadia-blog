@@ -31,11 +31,6 @@ url = "https://www.instagram.com/fadiaanaa/"
 icon = "fa-brands fa-instagram"
 
 [[params.social]]
-name = "Twitter"
-url = "https://twitter.com/fadiaanaa"
-icon = "fa-brands fa-twitter"
-
-[[params.social]]
 icon = "fa-brands fa-mastodon"
 name = "Mastodon"
 url = "https://mastodon.social/@fadiyah"

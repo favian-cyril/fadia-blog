@@ -8,8 +8,8 @@ tagline = "I write my thoughts on videogames on the [blog](/posts/) and share my
 
 [params.newsletter]
 enabled = true
-title = "newsletter"
-description = ""
+title = "Newsletter"
+description = "A newsletter about indie videogames, game development, and tech by Fadiyah Alaidrus."
 label = "Enter your email"
 button = "Subscribe"
 

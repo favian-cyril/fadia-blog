@@ -9,7 +9,7 @@ contact_entries:
 ---
 Hi there!
 
-I'm Fadiyah Alaidrus, an Indonesian writer, editor, and story developer based in the Netherlands. I spent 10 years working in journalism, as both a journalist and an editor, mainly covering gender, migration, technology, and human rights in Southeast Asia.
+I'm Fadiyah Alaidrus, an Arab-Indonesian writer, editor, and story developer based in the Netherlands. I spent 10 years working in journalism, as both a journalist and an editor, mainly covering gender, migration, technology, and human rights in Southeast Asia.
 
 Over the last two years, I have worked on several visual storytelling projects, including photo stories and interactive fictions.
 

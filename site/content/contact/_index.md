@@ -17,6 +17,6 @@ My passion lies at the intersection of stories and how to tell them. I love expl
 
 When I'm not working, you'll find me baking, rewatching BoJack Horseman, or playing videogames. I'm also trying to start working out... fingers crossed that one sticks!
 
-<h3 class="f4 b lh-title mb2">Wanna collaborate?</h3>
+### Wanna collaborate?
 
 Let's discuss it over coffee, tea, or just a good old-fashioned email conversation! You can reach me at fadiyah@protonmail.com
